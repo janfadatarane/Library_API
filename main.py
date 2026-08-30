@@ -5,7 +5,7 @@ from database import engine, Base
  
 
 app = FastAPI()
-
+Base.metadata.create_all(bind=engine)
 
 
 from routers import user, books, borrowing, login
